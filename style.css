@@ -1,0 +1,101 @@
+.calculadora {
+  width: 260px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #333;
+  border-radius: 10px;
+  box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2);
+  font-family: 'Arial', sans-serif;
+  color: #fff;
+}
+
+/* Estilo para la pantalla de resultados */
+#resultado {
+  width: 100%;
+  height: 50px;
+  background-color: #222;
+  color: #fff;
+  text-align: right;
+  padding: 10px;
+  border: none;
+  font-size: 24px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+}
+
+/* Estilo para los botones de la calculadora */
+button {
+  width: 60px;
+  height: 60px;
+  margin: 5px;
+  background-color: #222;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #666;
+}
+
+/* Estilo para los botones de las operaciones */
+button#suma,
+button#resta,
+button#multiplicacion,
+button#division {
+  background-color: #ff8c00;
+}
+
+button#suma:hover,
+button#resta:hover,
+button#multiplicacion:hover,
+button#division:hover {
+  background-color: #ff6600;
+}
+
+/* Estilo para el botón de igual y reset */
+button#igual {
+  background-color: #28a745;
+}
+
+button#igual:hover {
+  background-color: #218838;
+}
+
+button#reset {
+  background-color: #e74c3c;
+}
+
+button#reset:hover {
+  background-color: #c0392b;
+}
+
+/* Estilo para los botones numéricos */
+button#siete, button#ocho, button#nueve,
+button#cuatro, button#cinco, button#seis,
+button#uno, button#dos, button#tres,
+button#cero {
+  background-color: #555;
+}
+
+button#siete:hover, button#ocho:hover, button#nueve:hover,
+button#cuatro:hover, button#cinco:hover, button#seis:hover,
+button#uno:hover, button#dos:hover, button#tres:hover,
+button#cero:hover {
+  background-color: #666;
+}
+
+/* Diseño de la tabla para los botones */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+td {
+  padding: 10px;
+}
